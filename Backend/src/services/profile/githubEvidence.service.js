@@ -571,8 +571,14 @@ module.exports = {
   extractGithubUsername,
   normalizeSkillName,
 };
-// ths is github evidence
 
+/*
+ this is github evidence it takes hte skills and the give it to profile this skills can be edditted 
+
+
+
+
+*/
 
 
   
