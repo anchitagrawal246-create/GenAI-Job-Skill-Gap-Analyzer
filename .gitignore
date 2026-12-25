@@ -1,0 +1,16 @@
+@"
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+uploads/
+temp/
+"@ | Set-Content .gitignore
